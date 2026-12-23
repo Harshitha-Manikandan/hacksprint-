@@ -1,0 +1,13 @@
+Expected demonstration output (capture real screenshots from Wokwi):
+
+Input MED001
+Received ID: MED001
+Status: MATCH FOUND
+Name: Demo Product A
+Details: Sample information
+
+Input XYZ999
+Received ID: XYZ999
+Status: NOT FOUND
+
+The OLED should show the match or not-found message. This text is an expected-output guide, not proof that the simulation has been run.
